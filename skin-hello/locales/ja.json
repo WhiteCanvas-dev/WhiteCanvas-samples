@@ -1,0 +1,11 @@
+{
+  "hello.count": "{count} 件",
+  "hello.loading": "読み込み中...",
+  "hello.more": "もっと見る（{shown} / {total}）",
+  "hello.settings.colorTheme": "カラーテーマ",
+  "hello.settings.colorTheme.night": "ナイト",
+  "hello.settings.colorTheme.paper": "ペーパー",
+  "hello.settings.accentColor": "アクセントカラー（個別指定）",
+  "hello.settings.gridColumns": "列数",
+  "hello.settings.showCount": "ツールバーに件数を表示する"
+}

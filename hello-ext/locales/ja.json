@@ -1,0 +1,17 @@
+{
+  "helloExt.menu.mark": "Hello: マークする",
+  "helloExt.menu.unmark": "Hello: マークを外す",
+  "helloExt.menu.group": "Hello",
+  "helloExt.notify.markedTitle": "マークしました",
+  "helloExt.notify.markedBody": "{count} 件にマークを付けました（検索: hello:yes）",
+  "helloExt.panel.marked": "この項目はマーク済みです",
+  "helloExt.panel.markedAt": "マーク日時",
+  "helloExt.searchFilter.mark": "Hello マーク",
+  "helloExt.settings.badgeText": "バッジに表示する文字",
+  "helloExt.settings.badgePosition": "バッジの表示位置",
+  "helloExt.settings.position.top-left": "左上",
+  "helloExt.settings.position.top-right": "右上",
+  "helloExt.settings.position.bottom-left": "左下",
+  "helloExt.settings.position.bottom-right": "右下",
+  "helloExt.settings.notifyOnMark": "マーク時に通知を出す"
+}

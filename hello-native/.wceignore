@@ -1,0 +1,2 @@
+# The Rust source is not needed at run time, so it stays out of the .wce (it is still in the repository)
+native

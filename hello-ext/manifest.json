@@ -1,0 +1,86 @@
+{
+  "id": "hello-ext",
+  "name": "Hello Extension (sample)",
+  "description": "JS の Extension の最小のサンプル。右クリック「Hello: マークする」でメタデータを書き、hello:yes で検索でき、右パネルにバッジとセクションを出す。設定・通知・翻訳・ほかの Extension から呼べる API・PNG のアイコンの例でもある。",
+  "author": "WhiteCanvas Dev",
+  "version": "0.1.5",
+  "minAppVersion": "0.1.0",
+  "type": "plugin",
+  "permissions": [
+    "media:read",
+    "metadata:write"
+  ],
+  "provides": [
+    "app.hello.greet"
+  ],
+  "hooks": [
+    "app-started",
+    "media-focused",
+    "preview-action",
+    "settings-changed",
+    "hello-ext:mark",
+    "hello-ext:mark-batch",
+    "hello-ext:unmark"
+  ],
+  "entry": {
+    "js": "plugins/main.js"
+  },
+  "locales": {
+    "ja": "locales/ja.json",
+    "en": "locales/en.json"
+  },
+  "searchFilters": [
+    {
+      "token": "hello",
+      "key": "mark",
+      "label": "Hello マーク",
+      "labelKey": "helloExt.searchFilter.mark"
+    }
+  ],
+  "previewOverlay": {
+    "label": "Hello バッジ"
+  },
+  "settings": {
+    "badge_text": {
+      "type": "string",
+      "label": "バッジに表示する文字",
+      "labelKey": "helloExt.settings.badgeText",
+      "default": "Hello!"
+    },
+    "badge_position": {
+      "type": "select",
+      "label": "バッジの表示位置",
+      "labelKey": "helloExt.settings.badgePosition",
+      "options": [
+        {
+          "label": "左上",
+          "labelKey": "helloExt.settings.position.top-left",
+          "value": "top-left"
+        },
+        {
+          "label": "右上",
+          "labelKey": "helloExt.settings.position.top-right",
+          "value": "top-right"
+        },
+        {
+          "label": "左下",
+          "labelKey": "helloExt.settings.position.bottom-left",
+          "value": "bottom-left"
+        },
+        {
+          "label": "右下",
+          "labelKey": "helloExt.settings.position.bottom-right",
+          "value": "bottom-right"
+        }
+      ],
+      "default": "top-left"
+    },
+    "notify_on_mark": {
+      "type": "boolean",
+      "label": "マーク時に通知を出す",
+      "labelKey": "helloExt.settings.notifyOnMark",
+      "default": true
+    }
+  },
+  "icon": "assets/icon.png"
+}

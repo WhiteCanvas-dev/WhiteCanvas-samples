@@ -1,0 +1,27 @@
+{
+  "id": "hello-native",
+  "name": "Hello Native (sample)",
+  "description": "JS と Native を組み合わせた（ハイブリッドの）Extension の最小のサンプル。JS が右クリックのメニューを出し、Rust で書いた小さなプログラムがファイルを読んで大きさとチェックサムを返す。",
+  "author": "WhiteCanvas Dev",
+  "version": "0.1.0",
+  "minAppVersion": "0.1.0",
+  "type": "plugin",
+  "runtime": "hybrid",
+  "permissions": [
+    "media:read"
+  ],
+  "hooks": [
+    "app-started",
+    "hello-native:inspect"
+  ],
+  "entry": {
+    "js": "plugins/main.js"
+  },
+  "nativeEntry": {
+    "windows": "bin/windows/plugin.exe"
+  },
+  "locales": {
+    "ja": "locales/ja.json",
+    "en": "locales/en.json"
+  }
+}

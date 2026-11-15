@@ -1,0 +1,17 @@
+{
+  "helloExt.menu.mark": "Hello: Mark",
+  "helloExt.menu.unmark": "Hello: Unmark",
+  "helloExt.menu.group": "Hello",
+  "helloExt.notify.markedTitle": "Marked",
+  "helloExt.notify.markedBody": "Marked {count} item(s) (search: hello:yes)",
+  "helloExt.panel.marked": "This item is marked",
+  "helloExt.panel.markedAt": "Marked at",
+  "helloExt.searchFilter.mark": "Hello mark",
+  "helloExt.settings.badgeText": "Badge text",
+  "helloExt.settings.badgePosition": "Badge position",
+  "helloExt.settings.position.top-left": "Top left",
+  "helloExt.settings.position.top-right": "Top right",
+  "helloExt.settings.position.bottom-left": "Bottom left",
+  "helloExt.settings.position.bottom-right": "Bottom right",
+  "helloExt.settings.notifyOnMark": "Notify when marking"
+}

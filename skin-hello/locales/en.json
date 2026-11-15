@@ -1,0 +1,11 @@
+{
+  "hello.count": "{count} items",
+  "hello.loading": "Loading...",
+  "hello.more": "Show more ({shown} / {total})",
+  "hello.settings.colorTheme": "Color theme",
+  "hello.settings.colorTheme.night": "Night",
+  "hello.settings.colorTheme.paper": "Paper",
+  "hello.settings.accentColor": "Accent color (override)",
+  "hello.settings.gridColumns": "Columns",
+  "hello.settings.showCount": "Show the item count in the toolbar"
+}

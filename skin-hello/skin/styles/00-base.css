@@ -1,0 +1,99 @@
+/* skin-hello. The skin runs in its own frame, so these rules only affect the skin */
+
+.hs-root {
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+  background: var(--skin-bg-base, #101318);
+  color: var(--skin-text-primary, #e6e9ef);
+  font-family: system-ui, -apple-system, sans-serif;
+  font-size: 13px;
+}
+
+.hs-count {
+  padding: 2px 10px;
+  border-radius: 10px;
+  background: color-mix(in srgb, var(--skin-accent, #5b9cff) 20%, transparent);
+  color: var(--skin-accent, #5b9cff);
+  font-size: 11px;
+  white-space: nowrap;
+}
+
+.hs-body {
+  display: flex;
+  flex: 1;
+  overflow: hidden;
+}
+
+.hs-main {
+  flex: 1;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+}
+
+.hs-scroll {
+  flex: 1;
+  overflow: auto;
+  padding: 12px;
+}
+
+.hs-msg { padding: 24px; color: var(--skin-text-secondary, #8b94a3); }
+.hs-msg--error { color: #e05050; }
+
+.hs-grid {
+  display: grid;
+  gap: 10px;
+}
+
+.hs-card {
+  display: flex;
+  flex-direction: column;
+  border-radius: 8px;
+  overflow: hidden;
+  background: var(--skin-bg-surface, #181c23);
+  border: 1px solid var(--skin-border, #2c3340);
+  cursor: pointer;
+  transition: transform .12s, border-color .12s;
+}
+.hs-card:hover { transform: translateY(-2px); border-color: var(--skin-accent, #5b9cff); }
+.hs-card--last { box-shadow: 0 0 0 2px var(--skin-accent, #5b9cff); }
+
+.hs-thumb {
+  width: 100%;
+  aspect-ratio: 4 / 3;
+  object-fit: cover;
+  background: var(--skin-bg-elevated, #232934);
+  display: block;
+}
+
+.hs-caption {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  padding: 6px 8px;
+  min-width: 0;
+}
+.hs-name {
+  flex: 1;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+.hs-type {
+  font-size: 10px;
+  color: var(--skin-text-secondary, #8b94a3);
+}
+
+.hs-more {
+  display: block;
+  margin: 16px auto;
+  padding: 6px 16px;
+  border-radius: 6px;
+  border: 1px solid var(--skin-border, #2c3340);
+  background: var(--skin-bg-elevated, #232934);
+  color: var(--skin-text-primary, #e6e9ef);
+  cursor: pointer;
+}

@@ -1,0 +1,7 @@
+{
+  "helloNative.menu.inspect": "Hello Native: ファイルを調べる",
+  "helloNative.notify.title": "ファイルを調べました",
+  "helloNative.notify.body": "大きさ {size} ・ FNV-1a {hash} ・ 先頭のバイト {head}",
+  "helloNative.notify.failedTitle": "ファイルを調べられませんでした",
+  "helloNative.notify.noFile": "このメディアには読めるファイルがありません（Web ブックマークや書庫の中のファイルなど）"
+}

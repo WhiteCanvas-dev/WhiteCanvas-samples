@@ -1,0 +1,19 @@
+[package]
+name = "hello-native"
+version = "0.1.0"
+edition = "2021"
+license = "MIT"
+
+# A standalone program. After `cargo build --release`, copy target/release/hello-native.exe
+# to ../bin/windows/plugin.exe (the path in manifest.json "nativeEntry").
+
+[[bin]]
+name = "hello-native"
+path = "src/main.rs"
+
+[dependencies]
+serde_json = "1"
+
+[profile.release]
+opt-level = "s"
+strip = true

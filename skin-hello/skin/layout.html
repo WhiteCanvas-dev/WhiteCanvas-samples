@@ -1,0 +1,58 @@
+<div class="hs-root">
+
+  <!-- Toolbar: menu button on the left, search in the middle, item count on the right -->
+  <tool-bar>
+    <template v-slot:start>
+      <!-- A core component: it shows the icon bar, and hides itself when the user pins the icon bar -->
+      <icon-rail-toggle />
+    </template>
+    <template v-slot:center>
+      <search-bar />
+    </template>
+    <template v-slot:end>
+      <span v-if="skinSettings.show_count !== false" class="hs-count">{{ t('hello.count', { count: total }) }}</span>
+    </template>
+  </tool-bar>
+
+  <div class="hs-body">
+
+    <!-- <media-provider> only hands over the data (the items matching this tab's search). Drawing them is up to the skin -->
+    <media-provider class="hs-main">
+      <template v-slot:default="{ items, totalCount, loading, error, requestItemRange }">
+        <div v-if="loading" class="hs-msg">{{ t('hello.loading') }}</div>
+        <div v-else-if="error" class="hs-msg hs-msg--error">{{ error }}</div>
+        <div
+          v-else
+          class="hs-scroll"
+          @vue:mounted="requestItemRange(0, Math.min(totalCount, 100))"
+        >
+          <div class="hs-grid" :style="{ gridTemplateColumns: 'repeat(' + (skinSettings.grid_columns || 4) + ', 1fr)' }">
+            <div
+              v-for="item in items.filter(Boolean)"
+              :key="item.media_id"
+              class="hs-card"
+              :class="{ 'hs-card--last': item.media_id === lastOpened }"
+              :title="item.filename"
+              @dblclick="openItem(item.media_id)"
+              @contextmenu.prevent="onItemContextMenu(item, $event)"
+            >
+              <img class="hs-thumb" :src="'http://thumb.localhost/media/' + item.media_id" loading="lazy" />
+              <div class="hs-caption">
+                <span class="hs-name">{{ item.filename }}</span>
+                <span class="hs-type">{{ item.media_type }}</span>
+              </div>
+            </div>
+          </div>
+          <button
+            v-if="items.filter(Boolean).length < totalCount"
+            class="hs-more"
+            type="button"
+            @click="requestItemRange(items.filter(Boolean).length, items.filter(Boolean).length + 50)"
+          >{{ t('hello.more', { shown: items.filter(Boolean).length, total: totalCount }) }}</button>
+        </div>
+      </template>
+    </media-provider>
+
+  </div>
+
+</div>

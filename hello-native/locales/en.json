@@ -1,0 +1,7 @@
+{
+  "helloNative.menu.inspect": "Hello Native: Inspect file",
+  "helloNative.notify.title": "File inspected",
+  "helloNative.notify.body": "Size {size} · FNV-1a {hash} · First bytes {head}",
+  "helloNative.notify.failedTitle": "Could not inspect the file",
+  "helloNative.notify.noFile": "This item has no file of its own to read (for example, a web bookmark or a file inside an archive)"
+}
