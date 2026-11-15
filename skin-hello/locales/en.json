@@ -7,5 +7,6 @@
   "hello.settings.colorTheme.paper": "Paper",
   "hello.settings.accentColor": "Accent color (override)",
   "hello.settings.gridColumns": "Columns",
-  "hello.settings.showCount": "Show the item count in the toolbar"
+  "hello.settings.showCount": "Show the item count in the toolbar",
+  "hello.manifest.description": "A minimal skin sample. It draws the <media-provider> list in its own CSS grid and uses the item count, opening the viewer, remembering the last opened item, the core's context menu, and settings (theme, color, columns)."
 }

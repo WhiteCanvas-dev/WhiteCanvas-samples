@@ -2,8 +2,9 @@
   "id": "hello-ext",
   "name": "Hello Extension (sample)",
   "description": "JS の Extension の最小のサンプル。右クリック「Hello: マークする」でメタデータを書き、hello:yes で検索でき、右パネルにバッジとセクションを出す。設定・通知・翻訳・ほかの Extension から呼べる API・PNG のアイコンの例でもある。",
+  "descriptionKey": "helloExt.manifest.description",
   "author": "WhiteCanvas Dev",
-  "version": "0.1.5",
+  "version": "0.1.6",
   "minAppVersion": "0.1.0",
   "type": "plugin",
   "permissions": [

@@ -13,5 +13,6 @@
   "helloExt.settings.position.top-right": "右上",
   "helloExt.settings.position.bottom-left": "左下",
   "helloExt.settings.position.bottom-right": "右下",
-  "helloExt.settings.notifyOnMark": "マーク時に通知を出す"
+  "helloExt.settings.notifyOnMark": "マーク時に通知を出す",
+  "helloExt.manifest.description": "JS の Extension の最小のサンプル。右クリック「Hello: マークする」でメタデータを書き、hello:yes で検索でき、右パネルにバッジとセクションを出す。設定・通知・翻訳・ほかの Extension から呼べる API・PNG のアイコンの例でもある。"
 }

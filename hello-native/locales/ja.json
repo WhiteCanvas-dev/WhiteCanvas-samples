@@ -3,5 +3,6 @@
   "helloNative.notify.title": "ファイルを調べました",
   "helloNative.notify.body": "大きさ {size} ・ FNV-1a {hash} ・ 先頭のバイト {head}",
   "helloNative.notify.failedTitle": "ファイルを調べられませんでした",
-  "helloNative.notify.noFile": "このメディアには読めるファイルがありません（Web ブックマークや書庫の中のファイルなど）"
+  "helloNative.notify.noFile": "このメディアには読めるファイルがありません（Web ブックマークや書庫の中のファイルなど）",
+  "helloNative.manifest.description": "JS と Native を組み合わせた（ハイブリッドの）Extension の最小のサンプル。JS が右クリックのメニューを出し、Rust で書いた小さなプログラムがファイルを読んで大きさとチェックサムを返す。"
 }

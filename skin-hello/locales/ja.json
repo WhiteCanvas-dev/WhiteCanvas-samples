@@ -7,5 +7,6 @@
   "hello.settings.colorTheme.paper": "ペーパー",
   "hello.settings.accentColor": "アクセントカラー（個別指定）",
   "hello.settings.gridColumns": "列数",
-  "hello.settings.showCount": "ツールバーに件数を表示する"
+  "hello.settings.showCount": "ツールバーに件数を表示する",
+  "hello.manifest.description": "Skin の最小のサンプル。<media-provider> の一覧を自前の CSS グリッドで描き、件数の表示・ビューアーで開く・最後に開いた項目の記憶・コアの右クリックメニュー・設定（テーマ・色・列数）を使う。"
 }

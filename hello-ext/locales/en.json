@@ -13,5 +13,6 @@
   "helloExt.settings.position.top-right": "Top right",
   "helloExt.settings.position.bottom-left": "Bottom left",
   "helloExt.settings.position.bottom-right": "Bottom right",
-  "helloExt.settings.notifyOnMark": "Notify when marking"
+  "helloExt.settings.notifyOnMark": "Notify when marking",
+  "helloExt.manifest.description": "A minimal JS extension sample. Right-click \"Hello: Mark\" to write metadata, find marked items with hello:yes, and see a badge and a section in the right panel. It also shows settings, notifications, translations, an API other extensions can call, and a PNG icon."
 }

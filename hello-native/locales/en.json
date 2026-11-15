@@ -3,5 +3,6 @@
   "helloNative.notify.title": "File inspected",
   "helloNative.notify.body": "Size {size} · FNV-1a {hash} · First bytes {head}",
   "helloNative.notify.failedTitle": "Could not inspect the file",
-  "helloNative.notify.noFile": "This item has no file of its own to read (for example, a web bookmark or a file inside an archive)"
+  "helloNative.notify.noFile": "This item has no file of its own to read (for example, a web bookmark or a file inside an archive)",
+  "helloNative.manifest.description": "A minimal hybrid (JS + Native) extension sample. JS adds a context menu item, and a small program written in Rust reads the file and returns its size and checksum."
 }
