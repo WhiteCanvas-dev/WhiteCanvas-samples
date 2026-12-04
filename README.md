@@ -24,6 +24,10 @@ This writes `hello-ext.wce` next to the folder. In WhiteCanvas, open the **Exten
 
 `hello-native` already contains the built program (`bin/windows/plugin.exe`), so you don't need Rust just to try it. Its README explains how to rebuild it.
 
+## Building with an AI agent
+
+[AGENTS.md](AGENTS.md) tells AI coding agents (Claude Code, Codex and others) the rules for WhiteCanvas extensions, how to build a `.wce`, and how to reinstall and test an extension in a running WhiteCanvas through its developer MCP. Claude Code reads it through [CLAUDE.md](CLAUDE.md).
+
 ## Learn more
 
 - [Quick start](https://whitecanvas-dev.github.io/WhiteCanvas-site/en/develop/quickstart.html): make your first extension step by step

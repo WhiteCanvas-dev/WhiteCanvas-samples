@@ -24,6 +24,10 @@ node scripts/pack-wce.mjs hello-ext
 
 `hello-native` にはビルド済みのプログラム（`bin/windows/plugin.exe`）が入っているので、試すだけなら Rust は要りません。ビルドし直す方法は、その README にあります。
 
+## AI のエージェントと作る
+
+[AGENTS.md](AGENTS.md)（英語）には、AI のエージェント（Claude Code・Codex など）向けに、WhiteCanvas の Extension の決まり・`.wce` の作り方・開発者向けの MCP で動いている WhiteCanvas に入れ直して確かめる手順を書いています。Claude Code は [CLAUDE.md](CLAUDE.md) から読みます。
+
 ## もっと知る
 
 - [クイックスタート](https://whitecanvas-dev.github.io/WhiteCanvas-site/develop/quickstart.html)：最初の Extension を順に作る
